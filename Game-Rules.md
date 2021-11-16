@@ -30,7 +30,7 @@ The following official content is banned.
 - **Crossbow Expert.** Same as above. (See the Crack Shot feat in the Homebrew section for a compromise)
 - **Sharpshooter.** Same as above. (See the Crack Shot feat in the Homebrew section for a compromise)
 
-### Homebrew Caveat:
+## Homebrew Caveat
 The trouble with homebrew, as much as I personally love it, is that it is often unpredictable. Since most of the time the testing group the author experimented with before finalizing their creation, if they ever did a test run, is small, homebrewers can’t achieve the level of consensus that Wizards of the Coast can.
 
 To this end, if a DM finds that your specific homebrew arrangement is detrimental to the quest they wish to run, the DM has the right to suggest a temporary change to your homebrew or outright ask you to leave the quest following a discussion with admins. We want our DMs to be able to have fun too.
