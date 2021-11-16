@@ -1,4 +1,4 @@
-### Serverwide House Rules
+## Serverwide House Rules
 
 Specific exceptions to these rules may be made for some races or classes on a case by case basis. Individual DMs can grant exceptions to these as well.
 
@@ -22,7 +22,7 @@ Magic items (Like Boots of Flying), spells (like... Flight), or transformations 
 
 **Tool + Skill Proficiency:** If you make a skill check using a tool and you are proficient with the skill and the tool, you have advantage on the check. (Reminder, tool proficiency lets you make skill checks with the tool without having proficiency in the skill.)
 
-### Banned Content
+## Banned Content
 The following official content is banned.
 
 #### Feats
@@ -37,17 +37,17 @@ To this end, if a DM finds that your specific homebrew arrangement is detrimenta
 
 I don’t want this to become a cudgel DMs feel they can wield willy-nilly, mind you. I love homebrew, and personally feel that if a little unpredictability completely destroys your quest then you need to learn how to adapt, but not all DMs are the same and not all quests are equal. To the end of ensuring that homebrew isn’t clamped down on by DMs, I will make sure that only the most reasonable grievances lead to a point where your homebrew is encroached upon.
 
-### !bag and !coins
+## !bag and !coins
 If you wish to use the **!bag** and **!coins** aliases in Avrae to track your items and money, you must include a note on your sheet somewhere, preferably in the relevant places (i.e. making an empty item called "Tracked with !coins and !bag" in Dicecloud). This is to avoid any suspicions that you might be lying about something. The honor system can only be stretched so far, you know?
 
-### Character Death:
+## Character Death
 If your character dies, the next character you make starts at the same level with the minimum possible experience. Character death is uncommon, but it’s something that does still happen. When your character dies, though, you can still make a new one. This new character will not hold on to the equipment your previous character had (they’ll have the same starting equipment as any new character), but they will still be at the same level as the deceased character. They will, however, be reduced to the minimum XP total they could have to be that level.
 
 For example, if your level 8 character with 40,000 XP dies, your next character will be at level 8 as well, but have the minimum possible experience a level 8 character can have, which is 34,000.
 
 If you wish to swap characters without needing to have your character die, you may do so.
 
-### Character Retirement
+## Character Retirement
 
 **If your character has never been on a quest**, your character loses all XP they've accrued past the minimum threshold for their level, either through the Mee6 bot, the arena, or any other out of quest activities, following the same rules for character death.
 
@@ -55,7 +55,7 @@ If you wish to swap characters without needing to have your character die, you m
 
 So, for example, if my character with full plate (worth 900 gold) purchased from the smithy also has 700 gold on their person, and I've been on four quests with them, I can choose to swap to a new character and that character can choose to have either 600 starting gold, or they may choose to have 1150 starting gold.
 
-### Character Rebuilding:
+## Character Rebuilding
 
 If needed, you may change parts of your character after they’ve been created, with admin permission. Similar to retiring a character, it’s possible to realize you’ve made a mistake with your character sheet or feel like another option was the better choice for your character. That’s completely okay! It happens. If you wish to rebuild or change parts of your character, please reach out to an admin for permission. During a period when your character is not engaged in anything, such as a quest or a fight in an arena, submit the changed character sheet in #Character-Sheet-Checking and ping the HELPERs as well as the admin who gave you permission to rebuild with an “@” message, and they’ll take it from there. Please include a list of the things you’ve changed in the rebuild.
 
