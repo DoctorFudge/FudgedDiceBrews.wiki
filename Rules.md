@@ -1,4 +1,4 @@
-##Server Rules
+## Server Rules
 #### 1. Don't be a dick.
 
 I will interpret this liberally.
