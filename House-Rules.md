@@ -1,4 +1,4 @@
-## Serverwide House Rules:
+## Serverwide House Rules
 
 Specific exceptions to these rules may be made for some races or classes on a case by case basis. Individual DMs can grant exceptions to these as well.
 
