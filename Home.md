@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/aLFrReQ.png' class='image-location-top-right-bottom-left'>
+<center> <img src='https://i.imgur.com/aLFrReQ.png' class='image-location-top-right-bottom-left'> </center>
 
 # Server Overview
 - **Fudged Dice is a play-by-post server using the 5th Edition D&D play rules as a base.** There are a few homebrew rules in place, and a wealth of homebrew/unofficial content is available for consideration, but at the end of the day, we are playing 5E.
